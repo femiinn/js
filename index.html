@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn JavaScript</title>
+</head>
+<body>
+    <h1>Learn JavaScript</h1>
+
+    <script>
+        // Variable declaration with var
+        var course = "MERN";
+        document.write(course + "<br>");
+        console.log(course);
+
+        // Redeclaring var
+        var course = "JavaScript";
+        document.write(course + "<br>");
+
+        // Variable declaration with let
+        let company = "Futura";
+        document.write(company + "<br>");
+
+        // Constant declaration
+        const place = "Kozhikode";
+        document.write(place + "<br>");
+
+        // Number type
+        const phone = 12345;
+        document.write(typeof(phone) + "<br>");
+
+        // Boolean type
+        const booleanVal = true;
+        document.write(typeof(booleanVal) + "<br>");
+
+        // Age check
+        let age = 10;
+
+        if (age > 18) {
+            document.write("Eligible for vote<br>");
+        } else {
+            document.write("Not eligible<br>");
+        }
+
+        // Grade check
+        let mark = 20;
+
+        if (mark > 80) {
+            document.write("A<br>");
+        } else if (mark > 60) {
+            document.write("B<br>");
+        } else if (mark > 40) {
+            document.write("C<br>");
+        } else {
+            document.write("Failed<br>");
+        }
+
+        // Nested if
+        if (mark > 80) {
+            if (mark > 90) {
+                document.write("First Class<br>");
+            } else {
+                document.write("Second Class<br>");
+            }
+        } else {
+            document.write("Pass<br>");
+        }
+
+
+        //switch using print days in a week
+
+          let day = 5;
+
+        switch (day) {
+        case 1:
+            document.write("monday");
+            break;
+
+        case 2:
+            document.write("Tuesday");
+            break;
+
+        case 3:
+            document.write("Wednesday");
+            break;
+
+        case 4:
+            document.write("Thursday");
+            break;
+
+        case 5:
+            document.write("Friday");
+            break;
+
+        case 6:
+            document.write("Saturday");
+            break;
+
+        case 7:
+            document.write("sunday");
+            break;
+
+        default:
+            document.write("Invalid day number");
+         }
+
+
+          //print even numbers from 1-10
+          for (let i = 1; i <= 10; i++) {
+        if (i % 2 === 0) {
+            document.write(i + "<br>");
+        }
+    }
+         //print odd numbers from 1 -10
+
+          for (let i = 1; i <= 10; i++) {
+        if (i % 2 !== 0) {
+            document.write(i + "<br>");
+        }
+    }
+         
+
+
+        
+    </script>
+</body>
+</html>
